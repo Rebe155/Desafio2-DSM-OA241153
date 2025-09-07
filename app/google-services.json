@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "9443594021",
+    "firebase_url": "https://desafio2firebasedb-1fe85-default-rtdb.firebaseio.com",
+    "project_id": "desafio2firebasedb-1fe85",
+    "storage_bucket": "desafio2firebasedb-1fe85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:9443594021:android:690cf7a09f1bf59c6154cc",
+        "android_client_info": {
+          "package_name": "com.example.desafio2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZLTZ13VcatvWTI_fI_jd_v8txhNYDazI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
